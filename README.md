@@ -8,7 +8,7 @@ I have designed and built a class AB audio amplifier in order to amplify a low-l
 <h2>The Technology of the Circuit</h2>
 I have attached below an image with the design made in Tina Spice simulator. The circuit has two main gain stages: The first one is the voltage amplifier consisting in an OpAmp wired in an inverting configuration with an input impedance of 30 kohms routed in series with a volume potentiometer. The OpAmp has a negative feedback loop ,a 3 Mohms resistor, which makes the gain of the OpAmp to be around -100 when the volume is at maximum. The second stage contains a vbe multiplier with a class AB output stage whose gain is almost unity. Its role is to amplify the current on the power transistors connected to the load. The amplifier is powered by a dual voltage source of +9V and -9V and the signal source is actually the laptop itself. 
 <br />
-<h2>The Schematic in simulator</h2>
+<h2>The Schematic in Simulator</h2>
 <img src="https://imgur.com/SR3YW1U.png="80% width="80%" alt="Disk Sanitization Steps"/>
 <br />
 
